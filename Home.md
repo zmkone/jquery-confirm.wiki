@@ -232,5 +232,3 @@ Checkout the [documentation](http://craftpip.github.io/jquery-confirm) for furth
 Copyright (C) 2014-2017 jquery-confirm
 
 Licensed under [the MIT license](LICENSE).
-
-![image](https://user-images.githubusercontent.com/31361875/162731305-957af83b-dc06-4e87-adf5-adaa22a4d70a.png)
